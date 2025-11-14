@@ -22,22 +22,26 @@ namespace lotteryPicker
         private void inputButton_Click(object sender, EventArgs e)
         {
             Random randNum = new Random();
+            //Picks a random number
+
             int max = 100;
+            //Max number 
             
             List<int> numbers = new List<int>();
+            //Creates a list
 
-            while (numbers.Count < 6)
+            while (numbers.Count < 6) //Caps the list at 6 so it only outputs 6 numbers
             {
-                int n = randNum.Next(max);
+                int n = randNum.Next(max); //Picks the random numbers
                 if (!numbers.Contains(n))
                 {
-                    numbers.Add(n);
+                    numbers.Add(n); //Adds the random number to the list
                 }
             }
 
-            numbers.Sort();
+            numbers.Sort(); //Sorts the numbers from highest to lowest
 
-            outputLabel.Text = string.Join(" ", numbers);
+            outputLabel.Text = string.Join(" ", numbers); //Displays the numbers on the output box
 
         }
     }
