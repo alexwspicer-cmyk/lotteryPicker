@@ -41,7 +41,7 @@ namespace lotteryPicker
 
             numbers.Sort(); //Sorts the numbers from highest to lowest
 
-            outputLabel.Text = string.Join(" ", numbers); //Displays the numbers on the output box
+            outputLabel.Text = string.Join(" ", numbers); //Displays the numbers on the output box 
 
         }
     }
